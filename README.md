@@ -1,0 +1,1 @@
+An LLM-based project that explores long-term conversation memory optimization by selecting relevant information from past conversations and using it to generate context-aware answers with Qwen. Evaluated using the LongMemEval dataset and different memory strategies.
